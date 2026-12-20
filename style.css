@@ -181,10 +181,32 @@ h1 {
 }
 
 .lead {
-  margin: 0 auto 26px;
+  margin: 0 auto 22px;
   max-width: 560px;
   color: #ead7cc;
   font-size: 15.5px;
+}
+
+.beta-box {
+  margin: 0 auto 24px;
+  max-width: 520px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 168, 74, 0.52);
+  background: linear-gradient(180deg, rgba(46, 22, 16, 0.9), rgba(24, 12, 11, 0.92));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 24px rgba(255, 119, 36, 0.14);
+}
+.beta-title {
+  margin: 0 0 6px;
+  font: 800 12.5px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.beta-copy {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  color: #f0dfd4;
 }
 
 .actions {
