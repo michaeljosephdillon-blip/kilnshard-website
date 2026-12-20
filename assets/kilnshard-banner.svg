@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#120b0c"/>
+      <stop offset="0.48" stop-color="#2a1412"/>
+      <stop offset="0.82" stop-color="#692616"/>
+      <stop offset="1" stop-color="#b84a1e"/>
+    </linearGradient>
+    <radialGradient id="kilnGlow" cx="0.5" cy="0.62" r="0.42">
+      <stop offset="0" stop-color="#ffd580" stop-opacity="0.72"/>
+      <stop offset="0.35" stop-color="#ff7724" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ff7724" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shardMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0b8"/>
+      <stop offset="0.4" stop-color="#ff8c29"/>
+      <stop offset="1" stop-color="#8f2410"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="500" fill="url(#sky)"/>
+  <rect width="1024" height="500" fill="url(#kilnGlow)"/>
+  <!-- Distant basalt ridges -->
+  <path d="M0 390 L110 290 L215 345 L335 235 L435 325 L512 205 L610 315 L725 225 L840 320 L955 255 L1024 310 L1024 500 L0 500 Z" fill="#1b0e0e" opacity="0.78"/>
+  <!-- Mid molten fissures & kiln stone arches -->
+  <path d="M0 435 L160 365 L290 400 L440 340 L512 370 L640 330 L800 395 L930 355 L1024 395 L1024 500 L0 500 Z" fill="#12090a"/>
+  <path d="M180 445 L260 412 L345 438 M650 430 L740 398 L845 442 M420 462 L512 436 L615 466" fill="none" stroke="#ff8230" stroke-width="3" opacity="0.65" stroke-linecap="round"/>
+  <!-- Central towering fractured Kilnshard monolith -->
+  <polygon points="512,72 442,210 468,395 512,422 556,395 582,210" fill="#190c0c" stroke="#ffaa4c" stroke-width="3.2" stroke-linejoin="round"/>
+  <polygon points="512,92 458,214 480,378 512,400" fill="url(#shardMain)" opacity="0.92"/>
+  <polygon points="512,92 566,214 544,378 512,400" fill="#7a2012" opacity="0.92"/>
+  <path d="M512 92 L494 218 L526 274 L506 400" fill="none" stroke="#fff4cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Floating shattered ember shards orbiting the kiln -->
+  <polygon points="342,168 378,132 388,202 350,214" fill="#231210" stroke="#ff9640" stroke-width="2.5"/>
+  <polygon points="350,174 374,145 380,194" fill="#ff9438" opacity="0.82"/>
+  <polygon points="682,190 644,148 636,222 674,234" fill="#231210" stroke="#ffb058" stroke-width="2.5"/>
+  <polygon points="672,194 648,162 644,212" fill="#ffa84a" opacity="0.78"/>
+  <polygon points="222,272 252,248 256,294 226,304" fill="#ff7326" opacity="0.65"/>
+  <polygon points="798,278 770,256 766,298 794,308" fill="#ffb85e" opacity="0.65"/>
+  <!-- Rising embers -->
+  <g fill="#ffd88c">
+    <circle cx="430" cy="140" r="3" opacity="0.8"/>
+    <circle cx="598" cy="122" r="2.5" opacity="0.75"/>
+    <circle cx="315" cy="230" r="2.2" opacity="0.65"/>
+    <circle cx="715" cy="145" r="3.2" opacity="0.7"/>
+    <circle cx="472" cy="54" r="2.4" opacity="0.75"/>
+    <circle cx="554" cy="64" r="2" opacity="0.65"/>
+    <circle cx="268" cy="186" r="2" opacity="0.5"/>
+    <circle cx="764" cy="220" r="2.6" opacity="0.6"/>
+  </g>
+</svg>
