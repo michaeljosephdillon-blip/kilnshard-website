@@ -1,0 +1,26 @@
+name: kilnshard-website CI tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Static checks (links, assets, SEO tags, size budget)
+        run: node --test ci/site.test.mjs
+      - name: End-to-end smoke and runtime performance (headless Chrome)
+        run: |
+          cd ci
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund puppeteer-core
+          CHROME_PATH="$(command -v google-chrome || command -v chromium)" node e2e.mjs
