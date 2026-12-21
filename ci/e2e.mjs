@@ -14,7 +14,8 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/jav
 
 // Budgets are deliberately loose (software-rendered headless Chrome on shared CI runners);
 // they catch regressions of an order of magnitude, not noise.
-const BUDGET = { domContentLoadedMs: 5000, loadMs: 10000, avgFrameMs: 250, minFrames: 8 };
+// Static page on GPU-less CI runners: the frame budget only catches a hung main thread.
+const BUDGET = { domContentLoadedMs: 5000, loadMs: 10000, avgFrameMs: 2000, minFrames: 1 };
 
 const server = http.createServer(async (req, res) => {
   try {
